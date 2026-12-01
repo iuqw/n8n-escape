@@ -26,6 +26,10 @@ So the host `Function` constructor is still reachable from those host functions.
 
 ## Proof of concept
 
+The short form is below. The staged version in `poc.js` resolves the host
+`Function` through the context host functions and runs the command in several
+steps.
+
 Use this as the Code node body with "Run once for all items":
 
 ```js
